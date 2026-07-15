@@ -8,7 +8,7 @@ the same rules at generation time instead of getting corrected at review time.
 
 ![One source of truth, two consumers: the declared ModuleGraph feeds the BoundaryValidator (CI gate — violation means no merge) and the AgentSkillExporter (SKILL.md in agent context — rules obeyed at generation time)](article-assets/diagram.png)
 
-Article: (added after publish — see below)
+Article: [Your Module Boundaries Have a Second Reader Now — and It Isn't Human](https://medium.com/p/227cddd691ad)
 
 ## What's inside
 
